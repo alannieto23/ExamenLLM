@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN"
+      crossorigin="anonymous"
+    ></script>
+    <script defer src="./js/app.js"></script>
+  </head>
+
+  <body>
+    <header>
+      <section class="top">
+        <img src="./img/logos/Funko-Pop-Disney.png" alt="" />
+        <img src="./img/logos/Funko-Pop-Dragon-Ball.png" alt="" />
+        <img src="./img/logos/Funko-Pop-Harry-Potter.png" alt="" />
+        <img src="./img/logos/Funko-Pop-Juego-de-Tronos.png" alt="" />
+        <img src="./img/logos/Funko-Pop-Marvel.png" alt="" />
+        <img src="./img/logos/Funko-Pop-Star-Wars.png" alt="" />
+        <img src="./img/logos/Funko-Pop-Stranger-Things.png" alt="" />
+        <div>
+          <span>mi cuenta</span>
+        </div>
+      </section>
+
+      <section class="main-nav shadow">
+        <img src="./img/logos/Funkollection-Logo.png" alt="" />
+        <nav>
+          <a href="" class="active">COLECCIONES</a>
+          <a href="">FRANQUICIAS</a>
+          <a href="">NOVEDADES</a>
+          <a href="">OFERTAS</a>
+          <a href="">EXCLUSIVOS</a>
+        </nav>
+        <div class="search-container">
+          <input type="text" name="" id="search" placeholder="search" />
+          <div class="seach-icon">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-search"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"
+              />
+            </svg>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="options">
+        <div>
+          <select name="order" id="orderFilter">
+            <option value="-1">-</option>
+            <option value="N">Ordenar por nombre (A-Z)</option>
+            <option value="P">Ordenar por precio de menor a mayor</option>
+          </select>
+        </div>
+        <svg
+          onclick="changeView(4)"
+          class="icon-grid"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 448 512"
+        >
+          <path
+            fill="currentColor"
+            d="M192 176C192 202.5 170.5 224 144 224H48C21.49 224 0 202.5 0 176V80C0 53.49 21.49 32 48 32H144C170.5 32 192 53.49 192 80V176zM192 432C192 458.5 170.5 480 144 480H48C21.49 480 0 458.5 0 432V336C0 309.5 21.49 288 48 288H144C170.5 288 192 309.5 192 336V432zM256 80C256 53.49 277.5 32 304 32H400C426.5 32 448 53.49 448 80V176C448 202.5 426.5 224 400 224H304C277.5 224 256 202.5 256 176V80zM448 432C448 458.5 426.5 480 400 480H304C277.5 480 256 458.5 256 432V336C256 309.5 277.5 288 304 288H400C426.5 288 448 309.5 448 336V432z"
+            class=""
+          ></path>
+        </svg>
+        <svg
+          onclick="changeView(6)"
+          class="icon-grid"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 448 512"
+        >
+          <path
+            fill="currentColor"
+            d="M0 72C0 49.91 17.91 32 40 32H88C110.1 32 128 49.91 128 72V120C128 142.1 110.1 160 88 160H40C17.91 160 0 142.1 0 120V72zM0 232C0 209.9 17.91 192 40 192H88C110.1 192 128 209.9 128 232V280C128 302.1 110.1 320 88 320H40C17.91 320 0 302.1 0 280V232zM128 440C128 462.1 110.1 480 88 480H40C17.91 480 0 462.1 0 440V392C0 369.9 17.91 352 40 352H88C110.1 352 128 369.9 128 392V440zM160 72C160 49.91 177.9 32 200 32H248C270.1 32 288 49.91 288 72V120C288 142.1 270.1 160 248 160H200C177.9 160 160 142.1 160 120V72zM288 280C288 302.1 270.1 320 248 320H200C177.9 320 160 302.1 160 280V232C160 209.9 177.9 192 200 192H248C270.1 192 288 209.9 288 232V280zM160 392C160 369.9 177.9 352 200 352H248C270.1 352 288 369.9 288 392V440C288 462.1 270.1 480 248 480H200C177.9 480 160 462.1 160 440V392zM448 120C448 142.1 430.1 160 408 160H360C337.9 160 320 142.1 320 120V72C320 49.91 337.9 32 360 32H408C430.1 32 448 49.91 448 72V120zM320 232C320 209.9 337.9 192 360 192H408C430.1 192 448 209.9 448 232V280C448 302.1 430.1 320 408 320H360C337.9 320 320 302.1 320 280V232zM448 440C448 462.1 430.1 480 408 480H360C337.9 480 320 462.1 320 440V392C320 369.9 337.9 352 360 352H408C430.1 352 448 369.9 448 392V440z"
+            class=""
+          ></path>
+        </svg>
+      </section>
+
+      <section class="grid-figures grid-4">
+        <template>
+          <article class="card shadow-sm bg-light">
+            <img src="./img/boba-fett.jpg" class="card-img-top" alt="" />
+            <div class="card-body">
+              <h5 class="card-title"><a href="detail.html">Boba Fett</a></h5>
+              <p class="card-text">The best figure.</p>
+              <hr />
+              <p class="card-text price">16,95€</p>
+              <button class="btn btn-primary">Añadir carrito</button>
+            </div>
+            <div class="favorite">
+              <i class="fas fa-heart" data-id="${e.id}"></i>
+            </div>
+          </article>
+          <article class="card shadow-sm bg-light">
+            <img src="./img/chewbacca.jpg" alt="" />
+            <div class="card-body">
+              <h5 class="card-title">Chewbacca</h5>
+              <p class="card-text">The best figure.</p>
+              <hr />
+              <p class="card-text price">18,95€</p>
+              <button class="btn btn-primary">Añadir carrito</button>
+            </div>
+            <div class="favorite">
+              <i class="fas fa-heart" data-id="${e.id}"></i>
+            </div>
+          </article>
+          <article class="card shadow-sm bg-light">
+            <img src="./img/C-3PO.jpg" alt="" />
+            <div class="card-body">
+              <h5 class="card-title">3-CPO</h5>
+              <p class="card-text">The best figure</p>
+              <hr />
+              <p class="card-text price">15,95€</p>
+              <button class="btn btn-primary">Añadir carrito</button>
+            </div>
+            <div class="favorite">
+              <i class="fas fa-heart" data-id="${e.id}"></i>
+            </div>
+          </article>
+          <article class="card shadow-sm bg-light">
+            <img src="./img/grogu.jpg" alt="" />
+            <div class="card-body">
+              <h5 class="card-title">Grogu</h5>
+              <p class="card-text">The best figure</p>
+              <hr />
+              <p class="card-text price">15,95€</p>
+              <button class="btn btn-primary">Añadir carrito</button>
+            </div>
+            <div class="favorite">
+              <i class="fas fa-heart" data-id="${e.id}"></i>
+            </div>
+          </article>
+          <article class="card shadow-sm bg-light">
+            <img src="./img/harry-potter.jpg" alt="" />
+            <div class="card-body">
+              <h5 class="card-title">Harry Potter</h5>
+              <p class="card-text">The best figure</p>
+              <hr />
+              <p class="card-text price">15,95€</p>
+              <button class="btn btn-primary">Añadir carrito</button>
+            </div>
+            <div class="favorite">
+              <i class="fas fa-heart" data-id="${e.id}"></i>
+            </div>
+          </article>
+          <article class="card shadow-sm bg-light">
+            <img src="./img/ironman.jpg" alt="" />
+            <div class="card-body">
+              <h5 class="card-title">Iroman</h5>
+              <p class="card-text">The best figure</p>
+              <hr />
+              <p class="card-text price">13,95€</p>
+              <button class="btn btn-primary">Añadir carrito</button>
+            </div>
+            <div class="favorite">
+              <i class="fas fa-heart" data-id="${e.id}"></i>
+            </div>
+          </article>
+          <article class="card shadow-sm bg-light">
+            <img src="./img/hulk.jpg" alt="" />
+            <div class="card-body">
+              <h5 class="card-title">Hulk</h5>
+              <p class="card-text">The best figure</p>
+              <hr />
+              <p class="card-text price">13,95€</p>
+              <button class="btn btn-primary">Añadir carrito</button>
+            </div>
+            <div class="favorite">
+              <i class="fas fa-heart" data-id="${e.id}"></i>
+            </div>
+          </article>
+          <article class="card shadow-sm bg-light">
+            <img src="./img/doctor-strange.jpg" alt="" />
+            <div class="card-body">
+              <h5 class="card-title">Doctor Strange</h5>
+              <p class="card-text">The best figure</p>
+              <hr />
+              <p class="card-text price">19,95€</p>
+              <button class="btn btn-primary">Añadir carrito</button>
+            </div>
+            <div class="favorite">
+              <i class="fas fa-heart" data-id="${e.id}"></i>
+            </div>
+          </article>
+        </template>
+      </section>
+
+      <aside>
+        <section class="grid-testimonials">
+          <h3>Otros usuarios dicen...</h3>
+          <div class="testimonial">
+            <div class="stars-container">
+              <div class="star-on"></div>
+              <div class="star-on"></div>
+              <div class="star-on"></div>
+              <div class="star-on"></div>
+              <div class="star-on"></div>
+            </div>
+            <div class="row-1">
+              <img src="./img/people/photo-1.jpg" class="photo" />
+              <div class="name">Joan Perret</div>
+              <div class="data">12/12/2022</div>
+            </div>
+            <div class="row-2">Comprar aquí es una maravilla</div>
+          </div>
+          <div class="testimonial">
+            <div class="stars-container">
+              <div class="star-on"></div>
+              <div class="star-on"></div>
+              <div class="star-on"></div>
+              <div class="star-on"></div>
+              <div class="star-on"></div>
+            </div>
+            <div class="row-1">
+              <img src="./img/people/photo-8-f.jpg" class="photo" />
+              <div class="name">Sara Norma</div>
+              <div class="data">25/11/2022</div>
+            </div>
+            <div class="row-2">Los más barato y sin problemas</div>
+          </div>
+          <div class="testimonial">
+            <div class="stars-container">
+              <div class="star-on"></div>
+              <div class="star-on"></div>
+              <div class="star-on"></div>
+              <div class="star-on"></div>
+              <div class="star-on"></div>
+            </div>
+            <div class="row-1">
+              <img src="./img/people/photo-2.jpg" class="photo" />
+              <div class="name">Jorge Buenafuente</div>
+              <div class="data">13/10/2022</div>
+            </div>
+            <div class="row-2">
+              Sense dubte la plataforma del moment per comprar figures POP
+            </div>
+          </div>
+          <div class="testimonial">
+            <div class="stars-container">
+              <div class="star-on"></div>
+              <div class="star-on"></div>
+              <div class="star-on"></div>
+              <div class="star-on"></div>
+              <div class="star-off"></div>
+            </div>
+            <div class="row-1">
+              <img src="./img/people/photo-6.jpg" class="photo" />
+              <div class="name">Óscar Santos</div>
+              <div class="data">5/10/2022</div>
+            </div>
+            <div class="row-2">De lo mejor online, pero un poco caro</div>
+          </div>
+        </section>
+      </aside>
+    </main>
+  </body>
+</html>

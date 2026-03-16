@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Boba Fett",
+    "image": "boba-fett.jpg",
+    "categoria": "Star wars",
+    "preu": "16,95"
+  },
+  {
+    "id": 2,
+    "name": "Chewbacca",
+    "image": "chewbacca.jpg",
+    "categoria": "Star wars",
+    "preu": "18,95"
+  },
+  {
+    "id": 3,
+    "name": "3-CPO",
+    "image": "C-3PO.jpg",
+    "categoria": "Star wars",
+    "preu": "15,95"
+  },
+  {
+    "id": 4,
+    "name": "Grogu",
+    "image": "grogu.jpg",
+    "categoria": "Star wars",
+    "preu": "15,95"
+  },
+  {
+    "id": 5,
+    "name": "Harry Potter",
+    "image": "harry-potter.jpg",
+    "categoria": "Harry Potter",
+    "preu": "15,95"
+  },
+  {
+    "id": 6,
+    "name": "Iroman",
+    "image": "ironman.jpg",
+    "categoria": "Marvel",
+    "preu": "13,95"
+  },
+  {
+    "id": 7,
+    "name": "Hulk",
+    "image": "hulk.jpg",
+    "categoria": "Marvel",
+    "preu": "13,95"
+  },
+  {
+    "id": 7,
+    "name": "Doctor Strange",
+    "image": "doctor-strange.jpg",
+    "categoria": "Marvel",
+    "preu": "19,95"
+  }
+]
